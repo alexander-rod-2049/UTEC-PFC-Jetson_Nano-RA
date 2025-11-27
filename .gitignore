@@ -1,0 +1,23 @@
+# Ignorar compilados de Python
+__pycache__/
+*.py[cod]
+
+# Ignorar carpetas de build de ROS (si por error se crean aquí)
+build/
+install/
+log/
+
+# Ignorar archivos grandes (Modelos de IA y Engines)
+*.engine
+#*.pt
+*.onnx
+
+# Ignorar imágenes de prueba generadas
+*.jpg
+*.png
+intercambio/
+resultados_anteriores/
+
+# Ignorar configuraciones de sistema
+.vscode/
+.DS_Store
