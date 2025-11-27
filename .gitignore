@@ -8,9 +8,9 @@ install/
 log/
 
 # Ignorar archivos grandes (Modelos de IA y Engines)
-*.engine
-#*.pt
-*.onnx
+#*.engine
+*.pt
+#*.onnx
 
 # Ignorar imágenes de prueba generadas
 *.jpg
