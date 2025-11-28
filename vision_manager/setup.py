@@ -21,6 +21,7 @@ setup(
     entry_points={
         'console_scripts': [
             'vision_controller_node = vision_manager.vision_controller:main',
+            'vision_tester = vision_manager.vision_controller_tester:main',
         ],
     },
 )
